@@ -1,0 +1,1 @@
+{ "name": "veloshop", "version": "1.0.0", "private": true, "description": "VELOSHOP bicycle store", "engines": { "node": ">=18" } }

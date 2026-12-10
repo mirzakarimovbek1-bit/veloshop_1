@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VELOSHOP — Velosiped do‘koni</title>
+<meta name="description" content="VELOSHOP — 160+ velosiped: tog‘, shosse, elektr, bolalar va boshqalar.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚲%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header class="nav" id="home">
+  <div class="wrap navin">
+    <a href="#home" class="logo">🚲 VELO<b>SHOP</b></a>
+    <nav id="menu">
+      <a href="#home" data-i18n="nav_home"></a><a href="#catalog" data-i18n="nav_bikes"></a><a href="#cats" data-i18n="nav_cats"></a>
+      <a href="#sale" data-i18n="nav_sale"></a><a href="#about" data-i18n="nav_about"></a><a href="#contact" data-i18n="nav_contact"></a>
+    </nav>
+    <div class="acts">
+      <button class="ib" data-act="search" aria-label="Search">🔍</button>
+      <button class="ib cartb" data-act="cart" aria-label="Cart">🛒<span id="cc">0</span></button>
+      <select id="lang" aria-label="Language"><option value="uz">🇺🇿 O‘zbek</option><option value="en">🇬🇧 English</option><option value="ru">🇷🇺 Русский</option></select>
+      <button class="ib" data-act="theme" aria-label="Theme" id="themeb">🌙</button>
+      <button class="btn sm" data-act="auth" id="authb" data-i18n="register"></button>
+      <button class="ib burger" data-act="burger" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="hero"><div class="wrap">
+  <div class="car" id="car"><div class="slides" id="slides"></div>
+    <button class="cn p" data-act="prev" aria-label="Prev">‹</button><button class="cn n" data-act="next" aria-label="Next">›</button>
+    <div class="dots" id="dots"></div></div>
+</div></section>
+<section class="sec" id="cats"><div class="wrap"><h2 data-i18n="sec_cats"></h2><div class="catg" id="catg"></div></div></section>
+<section class="sec alt" id="catalog"><div class="wrap"><h2 data-i18n="sec_catalog"></h2>
+  <div class="tools"><input id="q" type="search" data-ph="search_ph" autocomplete="off"><select id="cat"></select><select id="sort"></select></div>
+  <p class="cnt" id="cnt"></p><div class="grid" id="grid"></div>
+  <div class="mw"><button class="btn gh" id="more" data-act="more" data-i18n="more"></button></div></div></section>
+<section class="sec"><div class="wrap"><h2 data-i18n="sec_best"></h2><div class="grid" id="best"></div></div></section>
+<section class="sec alt"><div class="wrap"><h2 data-i18n="sec_new"></h2><div class="grid" id="newg"></div></div></section>
+<section class="sec" id="sale"><div class="wrap"><h2 data-i18n="sec_sale"></h2><div class="grid" id="saleg"></div></div></section>
+<section class="sec alt"><div class="wrap"><h2 data-i18n="sec_brands"></h2><div class="brands" id="brands"></div></div></section>
+<section class="sec"><div class="wrap"><h2 data-i18n="sec_reviews"></h2><div class="revs">
+  <blockquote><p>★★★★★</p><span data-i18n="r1"></span><cite>Aziz K.</cite></blockquote>
+  <blockquote><p>★★★★★</p><span data-i18n="r2"></span><cite>Dilnoza M.</cite></blockquote>
+  <blockquote><p>★★★★☆</p><span data-i18n="r3"></span><cite>Sergey P.</cite></blockquote></div></div></section>
+<section class="sec alt"><div class="wrap two"><div><h2 data-i18n="sec_delivery"></h2><p data-i18n="delivery"></p></div><div id="about"><h2 data-i18n="sec_about"></h2><p data-i18n="about"></p></div></div></section>
+<section class="sec"><div class="wrap"><h2 data-i18n="sec_faq"></h2><div class="faq">
+  <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+  <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+  <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details></div></div></section>
+</main>
+<footer class="foot" id="contact"><div class="wrap fg">
+  <div><div class="logo">🚲 VELO<b>SHOP</b></div><p data-i18n="contact_t"></p></div>
+  <div><a href="tel:+998712000000">📞 +998 71 200 00 00</a><br><a href="mailto:info@veloshop.uz">✉️ info@veloshop.uz</a></div>
+  <div><a href="https://t.me/" target="_blank" rel="noopener">Telegram</a> · <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a> · <a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a> · <a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></div>
+</div><div class="wrap copy">© 2026 VELOSHOP. <span data-i18n="rights"></span></div></footer>
+<div class="modal" id="modal"><div class="box"><button class="x close" data-act="close" aria-label="Close">✕</button><div id="mbody"></div></div></div>
+<div id="toast" role="status"></div>
+<noscript><p style="padding:20px">JavaScript kerak / JavaScript required.</p></noscript>
+<script src="js/products.js"></script><script src="js/language.js"></script><script src="js/cart.js"></script><script src="js/auth.js"></script><script src="js/app.js"></script>
+</body></html>
